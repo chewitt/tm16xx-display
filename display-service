@@ -5,7 +5,7 @@
 LOCK_FILE="/run/display.lock"
 SERVICE_NAME="display"
 RESTART_SERVICE=0
-DISPLAY="display"
+DISPLAY="display-controller"
 DISPLAY_PATH=""
 NUM_DIGITS=""
 BRIGHTNESS=""
